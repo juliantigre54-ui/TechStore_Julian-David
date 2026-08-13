@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore - Prueba</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</head>
+<body>
+    <div class="container my-5" style="max-width:540px">
+  <div class="card shadow-sm">
+    <div class="card-body p-4">
+      <h4 class="text-center mb-4">Crear cuenta</h4>
+ 
+      <form class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Nombre</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Apellido</label>
+          <input type="text" class="form-control" required>
+        </div>
+ 
+        <div class="col-12">
+          <label class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" required>
+        </div>
+ 
+        <div class="col-md-6">
+          <label class="form-label">Tipo de documento</label>
+          <select class="form-select" required>
+            <option value="">Elegir...</option>
+            <option>Cédula de ciudadanía</option>
+            <option>Tarjeta de identidad</option>
+            <option>Pasaporte</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Número de documento</label>
+          <input type="text" class="form-control" required>
+        </div>
+ 
+        <div class="col-md-6">
+          <label class="form-label">Contraseña</label>
+          <input type="password" class="form-control" minlength="8" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Confirmar contraseña</label>
+          <input type="password" class="form-control" minlength="8" required>
+        </div>
+ 
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="terminos" required>
+            <label class="form-check-label" for="terminos">Acepto los términos y condiciones</label>
+          </div>
+        </div>
+ 
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary w-100">Crear cuenta</button>
+        </div>
+      </form>
+ 
+      <p class="text-center mt-3 mb-0">
+        ¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a>
+      </p>
+    </div>
+  </div>
+</div>
+<!-- Ejemplo de campo con mensaje de error -->
+<input type="password" class="form-control" minlength="8" required>
+<div class="invalid-feedback">La contraseña debe tener al menos 8 caracteres.</div>
+<div class="valid-feedback">¡Correcto!</div>
+
+    
+    
+
+
+</body>
+</html>

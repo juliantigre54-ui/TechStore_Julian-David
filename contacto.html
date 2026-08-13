@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos - La Rotta Store</title>
+
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</head>
+<body>
+    <div class="bg-light border-bottom py-1">
+  <div class="container d-flex flex-wrap justify-content-end gap-3 small text-primary">
+    <span>Televentas: (601) 000 0000</span>
+    <span>Atención al cliente: (601) 000 0000</span>
+    <a href="#" class="text-decoration-none text-primary">Rastrea tu pedido</a>
+    <a href="catalogo.html" class="text-decoration-none text-primary">Catálogo</a>
+    <a href="#" class="text-decoration-none text-primary">PQR</a>
+  </div>
+</div>
+<div class="bg-white py-3 border-bottom">
+  <div class="container d-flex align-items-center gap-3">
+ 
+    <a href="index.html" class="navbar-brand fw-bold fs-3 text-primary m-0">
+      <i class="bi bi-pc-display"></i> La Rotta Store
+    </a>
+ 
+    <form class="d-flex flex-grow-1" role="search">
+      <div class="input-group">
+        <span class="input-group-text bg-white"><i class="bi bi-search text-primary"></i></span>
+        <input class="form-control" type="search" placeholder="¿Qué buscas hoy?">
+      </div>
+    </form>
+ 
+    <a href="login.html" class="text-decoration-none text-center text-primary">
+      <i class="bi bi-person fs-4 d-block"></i>
+      <small>Mi cuenta</small>
+    </a>
+ 
+    <a href="carrito.html" class="text-decoration-none text-center text-primary position-relative">
+      <i class="bi bi-cart fs-4 d-block"></i>
+      <small>Mi carrito</small>
+      <span class="position-absolute top-0 start-100 translate-middle badge bg-danger">3</span>
+    </a>
+ 
+  </div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+  <div class="container">
+ 
+        <!-- Botón hamburguesa (celular) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+ 
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav">
+ 
+        <!-- Categorías (desplegable) -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#categorias" role="button" data-bs-toggle="dropdown">
+            Categorías
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="index.html#categorias">Portátiles</a></li>
+            <li><a class="dropdown-item" href="index.html#categorias">Computadores de escritorio</a></li>
+            <li><a class="dropdown-item" href="index.html#categorias">Monitores</a></li>
+            <li><a class="dropdown-item" href="index.html#categorias">Tarjetas gráficas</a></li>
+            <li><a class="dropdown-item" href="index.html#categorias">Procesadores</a></li>
+            <li><a class="dropdown-item" href="index.html#categorias">Memorias RAM</a></li>
+            <li><a class="dropdown-item" href="index.html#categorias">Discos SSD</a></li>
+            <li><a class="dropdown-item" href="index.html#categorias">Accesorios</a></li>
+          </ul>
+        </li>
+ 
+        <li class="nav-item"><a class="nav-link" href="index.html#envio">Rastrea tu envío</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contacto.html">Contáctanos</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#comocomprar">¿Cómo comprar?</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#tecnofertas">Tecnofertas</a></li>
+        <li class="nav-item"><a class="nav-link" href="nosotros.html">nosotros</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO CONTACTO ================= -->
+<header class="hero">
+  <svg class="circuit" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#6FA1FF" stroke-width="1.4" fill="none">
+      <path d="M0 80 H220 V180 H430 V60 H700 V220 H1000 V120 H1200"/>
+      <path d="M0 380 H160 V300 H360 V420 H620 V320 H900 V400 H1200"/>
+      <path d="M120 0 V80"/>
+      <path d="M430 0 V60"/>
+      <path d="M700 220 V500"/>
+      <path d="M900 400 V500"/>
+    </g>
+    <g fill="#6FA1FF">
+      <circle cx="220" cy="80" r="4"/>
+      <circle cx="430" cy="180" r="4"/>
+      <circle cx="700" cy="60" r="4"/>
+      <circle cx="1000" cy="220" r="4"/>
+      <circle cx="360" cy="300" r="4"/>
+      <circle cx="620" cy="420" r="4"/>
+      <circle cx="900" cy="320" r="4"/>
+    </g>
+  </svg>
+
+  <div class="container position-relative">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-8">
+        <div class="hero-eyebrow mb-3">// hablemos</div>
+        <h1 class="mb-3">¿Tienes dudas? Escríbenos.</h1>
+        <p class="lead mb-0">Nuestro equipo de asesores te responde en menos de 24 horas hábiles.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= DATOS DE CONTACTO ================= -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="cat-card">
+          <i class="bi bi-telephone"></i>
+          <span>(601) 000 0000</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="cat-card">
+          <i class="bi bi-whatsapp"></i>
+          <span>WhatsApp asesores</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="cat-card">
+          <i class="bi bi-envelope"></i>
+          <span>contacto@larottastore.com</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="cat-card">
+          <i class="bi bi-geo-alt"></i>
+          <span>Tunja, Boyacá</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMULARIO Y HORARIOS ================= -->
+<section class="py-5 bg-soft">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Formulario -->
+      <div class="col-lg-7">
+        <div class="section-eyebrow mb-2">Escríbenos</div>
+        <h2 class="section-title mb-4">Cuéntanos en qué te podemos ayudar</h2>
+
+        <form class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label small text-muted">Nombre completo</label>
+            <input type="text" class="form-control" placeholder="Tu nombre">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small text-muted">Correo electrónico</label>
+            <input type="email" class="form-control" placeholder="tucorreo@ejemplo.com">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small text-muted">Teléfono</label>
+            <input type="tel" class="form-control" placeholder="300 000 0000">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small text-muted">Motivo</label>
+            <select class="form-select">
+              <option selected>Selecciona una opción</option>
+              <option>Asesoría de compra</option>
+              <option>Estado de mi pedido</option>
+              <option>Garantía o soporte técnico</option>
+              <option>PQR</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label class="form-label small text-muted">Mensaje</label>
+            <textarea class="form-control" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary px-4">Enviar mensaje</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Horarios -->
+      <div class="col-lg-5">
+        <div class="section-eyebrow mb-2">Horario de atención</div>
+        <h2 class="section-title mb-4">Cuándo puedes escribirnos</h2>
+
+        <div class="d-flex flex-column gap-3">
+          <div class="d-flex justify-content-between border-bottom pb-2">
+            <span class="fw-semibold">Lunes a viernes</span>
+            <span class="text-muted">8:00 am - 6:00 pm</span>
+          </div>
+          <div class="d-flex justify-content-between border-bottom pb-2">
+            <span class="fw-semibold">Sábados</span>
+            <span class="text-muted">9:00 am - 2:00 pm</span>
+          </div>
+          <div class="d-flex justify-content-between">
+            <span class="fw-semibold">Domingos y festivos</span>
+            <span class="text-muted">Cerrado</span>
+          </div>
+        </div>
+
+        <div class="nosotros-teaser mt-4">
+          <div class="section-eyebrow mb-2">¿Prefieres hablar ya?</div>
+          <p class="text-muted mb-3">Escríbenos por WhatsApp y un asesor te atiende en minutos.</p>
+          <a href="#" class="btn btn-amber px-4">Chatear por WhatsApp</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section id="newsletter" class="bg-primary text-white text-center py-5">
+  <div class="container">
+    <h3>Suscríbete a nuestro boletín</h3>
+    <p>Recibe promociones y novedades de La Rotta Store.</p>
+    <form class="d-flex justify-content-center gap-2 flex-wrap">
+      <input type="email" class="form-control w-auto" placeholder="Tu correo electrónico">
+      <button class="btn btn-warning" type="submit">Suscribirme</button>
+    </form>
+  </div>
+</section>
+<footer style="background:#14213d; color:#cfd6e4; padding:24px; text-align:center; font-family:Arial, sans-serif; font-size:14px;">
+  <p style="margin:0 0 8px; color:#ffffff; font-weight:bold;">La Rotta Store</p>
+  <p style="margin:0 0 12px;">
+    <a href="#" style="color:#cfd6e4; text-decoration:none; margin:0 10px;">Categorías</a>
+    <a href="#" style="color:#cfd6e4; text-decoration:none; margin:0 10px;">¿Cómo comprar?</a>
+    <a href="#" style="color:#cfd6e4; text-decoration:none; margin:0 10px;">Rastrea tu envío</a>
+    <a href="#" style="color:#cfd6e4; text-decoration:none; margin:0 10px;">Contáctanos</a>
+    <a href="#" style="color:#cfd6e4; text-decoration:none; margin:0 10px;">PQR</a>
+  </p>
+  <p style="margin:0; color:#7c86a1;">Televentas: (601) 000 0000 | Atención al cliente: (601) 000 0000</p>
+  <p style="margin:8px 0 0; color:#7c86a1;">&copy; 2026 La Rotta Store. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
